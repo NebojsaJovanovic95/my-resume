@@ -4,28 +4,29 @@ Toronto, ON
 nebojsajovanovic95@gmail.com | +1 647-896-6495  
 [LinkedIn](https://www.linkedin.com/in/nebojsa-jovanovic-9928306a/) | [GitHub](https://github.com/NebojsaJovanovic95)
 
-# MECHANICAL ENGINEER | TECHNICAL ENGINEERING & SYSTEMS INTEGRATION
+# MECHANICAL ENGINEER | PROJECT ENGINEERING & TECHNICAL INTEGRATION
 
 ## PROFESSIONAL SUMMARY
 
-Mechanical Engineer with experience in multidisciplinary engineering, technical project execution, and industrial systems integration. Former Intermediate Mechanical Engineer at Hatch, with experience in mechanical equipment package engineering, equipment specifications, vendor technical reviews, and commissioning support on major industrial projects.
+Mechanical Engineer with over six years of experience in multidisciplinary engineering and technical project execution at Hatch. Background in mechanical equipment package engineering, equipment specifications, vendor technical evaluations, engineering interfaces, and coordination of technical deliverables across major industrial projects.
 
-Experienced in evaluating technical submissions, coordinating equipment interfaces, and managing engineering deliverables across multidisciplinary teams. Combines a mechanical engineering foundation with practical experience in industrial software, automation, real-time systems, and computer vision.
+Experienced in reviewing technical submissions, resolving engineering discrepancies, and coordinating requirements across vendors, engineering disciplines, construction, and commissioning teams. Combines a mechanical engineering foundation with practical experience in industrial software, automation, real-time systems, and computer vision.
 
-Currently designing and developing VISP, an industrial computer vision platform, applying engineering principles to system architecture, component integration, data management, and edge computing.
+Currently designing and developing VISP, an industrial computer vision platform involving system architecture, camera integration, data management, edge computing, and automated testing.
 
 ## CORE COMPETENCIES
 
-- Technical Engineering and Systems Integration
+- Technical Project Engineering
 - Mechanical Equipment Package Engineering
-- Equipment Specifications and Technical Documentation
-- Vendor Technical Reviews and Coordination
-- Engineering Interfaces and Cross-Disciplinary Collaboration
+- Engineering Coordination and Technical Interfaces
+- Equipment Specifications and Technical Reviews
+- Vendor Evaluation and Coordination
+- Technical Issue Resolution
+- Cross-Functional Project Execution
+- Systems Integration and Component Interfaces
+- Technical Documentation and Deliverables
 - Systems Completion and Commissioning
-- Construction Turnover and Handover
-- System Architecture and Component Integration
 - Industrial Automation and Computer Vision
-- Technical Problem Solving and Software Testing
 
 ## PROFESSIONAL EXPERIENCE
 
@@ -39,7 +40,7 @@ Toronto, ON | January 2020 – July 2026
 - Reviewed vendor drawings, engineering documents, and technical submissions against project requirements.
 - Evaluated vendor quotations and technical offers to support equipment selection and procurement recommendations.
 - Coordinated equipment interfaces and technical requirements with vendors and multidisciplinary engineering teams.
-- Identified technical discrepancies, tracked review comments, and coordinated their resolution.
+- Identified technical discrepancies in vendor submissions, tracked review comments, and coordinated resolution with relevant stakeholders.
 - Contributed to engineering work associated with the La Fontayne Tunnel fire ventilation system.
 
 **Industrial Software, Automation and Technology**
@@ -60,7 +61,7 @@ Hatch-Bantrel Joint Venture | Project assignment during Hatch employment
 - Prepared Handover Packages, Subsystem Test Packages, and Notices of Energization (NOEs).
 - Coordinated technical information and outstanding deliverables across engineering, construction, project management, and commissioning teams.
 - Used SmartPlant Foundation, Smart Completions, and SharePoint to manage engineering information, completion records, and handover documentation.
-- Monitored outstanding documentation and completion requirements to support system turnover.
+- Tracked outstanding system completion deliverables and coordinated their closure across project teams to support system turnover.
 - Automated repetitive documentation activities, including NOE document generation.
 
 ## SELECTED ENGINEERING PROJECT
@@ -84,7 +85,7 @@ Designing and developing a modular, on-premises industrial computer vision platf
 
 **Mechanical and Technical Engineering:** Mechanical equipment package engineering, equipment specifications, datasheets, vendor drawing reviews, technical bid evaluations, equipment interfaces, technical documentation.
 
-**Systems and Integration:** System architecture, component integration, industrial networking, real-time systems, edge computing, data acquisition, system configuration, technical interfaces, software testing.
+**Project Engineering and Integration:** Technical coordination, engineering interfaces, component integration, system architecture, technical issue resolution, cross-functional collaboration, system configuration, software testing.
 
 **Systems Completion and Commissioning:** Systemization, subsystem turnover, Handover Packages, Subsystem Test Packages, Notices of Energization, SmartPlant Foundation, Smart Completions, SharePoint.
 
