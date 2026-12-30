@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.11" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>resume_software</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="resume.css" />
+  <!-- Include Mermaid.js for diagrams -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+
+  <!-- Initialize Mermaid on page load -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      if (window.mermaid) {
+        mermaid.initialize({
+          startOnLoad: true,
+          theme: "default", /* You can switch to "neutral", "forest", etc. */
+          flowchart: { curve: "linear" }
+        });
+      }
+    });
+  </script>
+
+</head>
+<body>
+<h1 id="nebojsa-jovanovic">Nebojsa Jovanovic</h1>
+<p>Toronto, ON<br />
+nebojsajovanovic95@gmail.com | +1 647-896-6495<br />
+<a
+href="https://www.linkedin.com/in/nebojsa-jovanovic-9928306a/">LinkedIn</a>
+| <a href="https://github.com/NebojsaJovanovic95">GitHub</a></p>
+<h1 id="software-engineer-backend-systems-computer-vision">SOFTWARE
+ENGINEER | BACKEND SYSTEMS &amp; COMPUTER VISION</h1>
+<h2 id="professional-summary">PROFESSIONAL SUMMARY</h2>
+<p>Software engineer with a Mechanical Engineering background and
+experience developing industrial software, real-time systems, and
+computer vision solutions. Currently designing and developing VISP, a
+modular, on-premises computer vision platform, with a focus on backend
+services, system architecture, data management, and asynchronous
+inference workflows.</p>
+<p>Experience with Go, Python, C++, C#, PostgreSQL, RabbitMQ, and
+Linux-based systems. Combines software development experience with an
+understanding of industrial environments, where reliable integration
+between software, hardware, data infrastructure, and operational systems
+is essential.</p>
+<h2 id="technical-skills">TECHNICAL SKILLS</h2>
+<p><strong>Programming:</strong> Go, Python, C, C++, C#, JavaScript,
+TypeScript, SQL, Shell</p>
+<p><strong>Backend and Systems:</strong> REST APIs, asynchronous
+messaging, system architecture, component integration, data ingestion,
+RTSP, Linux</p>
+<p><strong>Databases and Storage:</strong> PostgreSQL, MongoDB, SQLite,
+SeaweedFS, MinIO</p>
+<p><strong>Messaging and Infrastructure:</strong> RabbitMQ, Podman,
+containerized services, S3-compatible object storage</p>
+<p><strong>Computer Vision and Machine Learning:</strong> PyTorch,
+OpenCV, CUDA, edge computing, machine-learning inference</p>
+<p><strong>Frameworks and Development Tools:</strong> Flask, Django,
+Angular, Azure DevOps, Git</p>
+<p><strong>Testing:</strong> Unit testing, integration testing, database
+integration testing</p>
+<h2 id="selected-software-engineering-project">SELECTED SOFTWARE
+ENGINEERING PROJECT</h2>
+<h3 id="visp-vision-industrial-systems-platform">VISP — Vision
+Industrial Systems Platform</h3>
+<p>Personal Engineering Project | Go, Python, PostgreSQL, Linux, Podman,
+SeaweedFS, RabbitMQ</p>
+<p>Designing and developing a modular, on-premises industrial computer
+vision platform that provides reusable infrastructure for camera
+acquisition, image management, inference processing, and detection
+workflows.</p>
+<ul>
+<li>Designed a modular architecture separating camera acquisition,
+server-side management, data persistence, and inference processing.</li>
+<li>Developing a Go-based backend server responsible for camera
+registration, configuration management, image acquisition workflows, and
+HTTP API operations.</li>
+<li>Integrated RTSP camera workflows to acquire images from network
+cameras.</li>
+<li>Designed PostgreSQL data models and relationships for cameras,
+subscriptions, images, and inference tasks.</li>
+<li>Integrated SeaweedFS as S3-compatible object storage for image
+persistence and retrieval, separating image data from database
+metadata.</li>
+<li>Designed asynchronous inference workflows using RabbitMQ to decouple
+image acquisition and server operations from GPU-intensive inference
+processing.</li>
+<li>Defined messaging contracts, task lifecycle handling, and component
+interfaces between the server and inference engine.</li>
+<li>Implemented automated unit and integration tests covering
+application logic, database operations, and system workflows.</li>
+<li>Used Podman to manage containerized development services and
+supporting infrastructure.</li>
+</ul>
+<h2 id="professional-experience">PROFESSIONAL EXPERIENCE</h2>
+<h3 id="hatch-ltd.-intermediate-mechanical-engineer">HATCH LTD. —
+Intermediate Mechanical Engineer</h3>
+<p>Toronto, ON | January 2020 – July 2026</p>
+<p><strong>Industrial Software, Automation and Technology</strong></p>
+<ul>
+<li>Co-developed VISTA, a real-time hydro energy plant operating and
+optimization system using C++ and C#.</li>
+<li>Contributed to data ingestion and performance analysis capabilities
+supporting real-time plant monitoring and optimization.</li>
+<li>Maintained and modernized legacy C++ and C# components, including
+migrating legacy container-library functionality to the modern C++
+standard library.</li>
+<li>Contributed to industrial computer vision solutions for Onaping
+Depth Mine using Python, Flask, PyTorch, and Angular.</li>
+<li>Worked with edge-computing systems for field-level monitoring and
+machine-learning model execution in industrial environments.</li>
+<li>Used Azure DevOps to support software development, testing, and
+deployment workflows.</li>
+<li>Applied software and automation techniques to improve industrial
+data processing and engineering workflows.</li>
+</ul>
+<p><strong>Mechanical and Equipment Package Engineering</strong></p>
+<ul>
+<li>Supported mechanical equipment package engineering across industrial
+projects in the lithium and copper sectors, including Lilac, Li-Cycle,
+and Manjar Maju Refinery.</li>
+<li>Prepared and reviewed equipment specifications, datasheets, and
+technical documentation.</li>
+<li>Reviewed vendor drawings, engineering documents, and technical
+submissions against project requirements.</li>
+<li>Evaluated vendor quotations and technical offers to support
+equipment selection and procurement recommendations.</li>
+<li>Coordinated equipment interfaces and technical requirements with
+vendors and multidisciplinary engineering teams.</li>
+<li>Contributed to engineering work associated with the La Fontayne
+Tunnel fire ventilation system.</li>
+</ul>
+<p><strong>Project Assignment: Handover Coordinator — Jansen Potash
+Project</strong><br />
+Hatch-Bantrel Joint Venture | Project assignment during Hatch
+employment</p>
+<ul>
+<li>Supported the commissioning team in transitioning constructed
+systems and subsystems toward commissioning and operational
+readiness.</li>
+<li>Coordinated system and subsystem handover activities, including
+preparation and tracking of technical documentation and completion
+deliverables.</li>
+<li>Prepared Handover Packages, Subsystem Test Packages, and Notices of
+Energization (NOEs).</li>
+<li>Coordinated technical information and outstanding deliverables
+across engineering, construction, project management, and commissioning
+teams.</li>
+<li>Automated repetitive documentation activities, including NOE
+document generation.</li>
+</ul>
+<h2 id="education">EDUCATION</h2>
+<h3 id="university-of-toronto">UNIVERSITY OF TORONTO</h3>
+<p>Bachelor of Applied Science — Mechanical Engineering | 2020</p>
+<p>Minor in Robotics and Mechatronics</p>
+<p>Hatch Engineering Entrance Scholarship — Full Tuition Scholarship</p>
+</body>
+</html>
