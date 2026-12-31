@@ -81,8 +81,6 @@ Designing and developing a modular, on-premises industrial computer vision platf
 
 **Infrastructure and Development Tools:** Linux, Docker, Podman, RabbitMQ, SeaweedFS, REST APIs, RTSP, Flask, Angular, PyTorch, Azure DevOps, Git.
 
-**Engineering Analysis:** Academic experience with finite element analysis and computational fluid dynamics using ANSYS.
-
 ## EDUCATION
 
 ### UNIVERSITY OF TORONTO
