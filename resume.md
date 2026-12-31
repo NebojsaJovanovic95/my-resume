@@ -57,32 +57,29 @@ Hatch-Bantrel Joint Venture | Project assignment during Hatch employment
 
 ## SELECTED ENGINEERING PROJECT
 
-### VISP — Vision Industrial Systems Platform
-Personal Engineering Project | Go, Python, PostgreSQL, Linux, Podman, SeaweedFS, MinIO, RabbitMQ
+VISP — Vision Industrial Systems Platform
+Personal Engineering Project | Go, Python, PostgreSQL, Linux, Podman, SeaweedFS, RabbitMQ
 
-Designing and developing a modular, on-premises industrial computer vision platform providing reusable infrastructure for video acquisition, inference, data management, and analytics.
-
-- Designed a modular system architecture separating camera acquisition, server-side management, data persistence, and inference responsibilities.
-- Developing a Go-based server to manage camera registration, configuration, image acquisition workflows, and HTTP API operations.
+Designing and developing a modular, on-premises industrial computer vision platform for camera acquisition, inference processing, and centralized image and detection management.
+- Designed a modular system architecture separating camera acquisition, server management, data persistence, and inference processing.
+- Developing a Go-based server to manage camera registration, configuration, image acquisition, and API operations.
 - Integrated RTSP camera workflows for acquiring images from network cameras.
 - Designed PostgreSQL data models for camera configuration, subscriptions, image metadata, and associated relationships.
-- Integrated SeaweedFS as S3-compatible object storage for image persistence and retrieval, separating image data from database metadata.
+- Integrated SeaweedFS object storage for image persistence and retrieval, separating image data from database metadata.
 - Defined component responsibilities, API contracts, and database constraints, supported by automated unit and integration testing.
-- Developing asynchronous messaging with RabbitMQ to decouple image acquisition and server workflows from GPU-intensive inference processing.
+- Implemented asynchronous messaging with RabbitMQ to decouple image acquisition and server workflows from GPU-intensive inference processing.
 
 ## TECHNICAL SKILLS
 
-**Engineering and Systems Integration:** Mechanical equipment package engineering, equipment specifications, datasheets, vendor drawing reviews, technical bid evaluations, equipment interfaces, technical coordination, system architecture, component integration, technical issue resolution.
+**Engineering:** Mechanical equipment package engineering, equipment specifications, datasheets, vendor drawing reviews, technical bid evaluations, equipment and engineering interfaces, multidisciplinary coordination.
 
 **Systems Completion and Commissioning:** Systemization, subsystem turnover, Handover Packages, Subsystem Test Packages, Notices of Energization, SmartPlant Foundation, Smart Completions, SharePoint.
 
-**Industrial Technology:** Industrial automation, control systems, real-time data systems, computer vision, edge computing, machine learning.
+**Industrial Technology:** Industrial automation, control systems, real-time industrial software, computer vision, edge computing, machine learning.
 
-**Programming:** C, C++, C#, Go, Python, JavaScript, TypeScript, SQL, Shell.
+**Programming and Databases:** C, C++, C#, Go, Python, JavaScript, TypeScript, SQL, PostgreSQL.
 
-**Databases and Infrastructure:** PostgreSQL, MongoDB, SQLite, SeaweedFS, MinIO, Linux, Podman, RabbitMQ, REST APIs, RTSP.
-
-**Frameworks and Development Tools:** Flask, Django, Angular, PyTorch, CUDA, Azure DevOps, Git.
+**Infrastructure and Development Tools:** Linux, Docker, Podman, RabbitMQ, SeaweedFS, REST APIs, RTSP, Flask, Angular, PyTorch, Azure DevOps, Git.
 
 **Engineering Analysis:** Academic experience with finite element analysis and computational fluid dynamics using ANSYS.
 
